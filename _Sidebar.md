@@ -4,10 +4,10 @@ __Documentación__
 
 * [2. Descripción del problema](https://github.com/Aykull/TECMFSServer/wiki/Descripcion-del-problema)
 
-* [3. Planificación y administración](https://github.com/Aykull/TECMFSServer/wiki/)
+* [3. Planificación y administración](https://github.com/Aykull/TECMFSServer/wiki)
 
-* [4. Diagrama de clases](https://github.com/Aykull/TECMFSServer/wiki/)
+* [4. Diagrama de clases](https://github.com/Aykull/TECMFSServer/wiki)
 
-* [5. Estructuras desarrolladas](https://github.com/Aykull/TECMFSServer/wiki/)
+* [5. Estructuras desarrolladas](https://github.com/Aykull/TECMFSServer/wiki)
 
-* [6. Algoritmos desarrollados](https://github.com/Aykull/TECMFSServer/wiki/)
+* [6. Algoritmos desarrollados](https://github.com/Aykull/TECMFSServer/wiki)
