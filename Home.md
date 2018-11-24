@@ -12,8 +12,8 @@
 ### **Profesor:**                                  
 Isaac Ramirez     
 
-### **Estudiantes - carne:**
-Yendry Diaz - 
+### **Estudiantes - carné:**
+Yendry Díaz Solís - 2015068804.
 
 Lucia Monge Golcher - 2017147709    
 
