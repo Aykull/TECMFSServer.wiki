@@ -2,9 +2,9 @@ __Documentación__
 
 * [1. Portada](https://github.com/Aykull/TECMFSServer/wiki)
 
-* [2. Descripcion del problema](https://github.com/Aykull/TECMFSServer/wiki/Descripcion-del-problema)
+* [2. Descripción del problema](https://github.com/Aykull/TECMFSServer/wiki/Descripcion-del-problema)
 
-* [3. Planificacion y administracion](https://github.com/Aykull/TECMFSServer/wiki/)
+* [3. Planificación y administración](https://github.com/Aykull/TECMFSServer/wiki/)
 
 * [4. Diagrama de clases](https://github.com/Aykull/TECMFSServer/wiki/)
 
