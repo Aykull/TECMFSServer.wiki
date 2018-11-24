@@ -13,7 +13,7 @@
 Isaac Ramirez     
 
 ### **Estudiantes - carne:**
-Yendri Diaz - 
+Yendry Diaz - 
 
 Lucia Monge Golcher - 2017147709    
 
