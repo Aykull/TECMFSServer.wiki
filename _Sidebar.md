@@ -1,13 +1,13 @@
 __Documentación__
 
-* [Portada](https://github.com/Aykull/TECMFSServer/wiki)
+* 1. [Portada](https://github.com/Aykull/TECMFSServer/wiki)
 
-* [Descripcion del problema](https://github.com/Aykull/TECMFSServer/wiki/Descripcion-del-problema)
+* 2. [Descripcion del problema](https://github.com/Aykull/TECMFSServer/wiki/Descripcion-del-problema)
 
-* [Planificacion y administracion](https://github.com/Aykull/TECMFSServer/wiki/)
+* 3. [Planificacion y administracion](https://github.com/Aykull/TECMFSServer/wiki/)
 
-* [Diagrama de clases](https://github.com/Aykull/TECMFSServer/wiki/)
+* 4. [Diagrama de clases](https://github.com/Aykull/TECMFSServer/wiki/)
 
-* [Estructuras desarrolladas](https://github.com/Aykull/TECMFSServer/wiki/)
+* 5. [Estructuras desarrolladas](https://github.com/Aykull/TECMFSServer/wiki/)
 
-* [Algoritmos desarrollados](https://github.com/Aykull/TECMFSServer/wiki/)
+* 6. [Algoritmos desarrollados](https://github.com/Aykull/TECMFSServer/wiki/)
