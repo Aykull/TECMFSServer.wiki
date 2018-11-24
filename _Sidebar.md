@@ -10,4 +10,4 @@ __Documentación__
 
  [5. Estructuras desarrolladas](https://github.com/Aykull/TECMFSServer/wiki)
 
- [6. Algoritmos desarrollados](https://github.com/Aykull/TECMFSServer/wiki)
+ [6. Algoritmos desarrollados](https://github.com/Aykull/TECMFSServer/wiki/Descripci%C3%B3n-de-los-algoritmos-desarrolladas)
